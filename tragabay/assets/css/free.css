@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap');
+
+
+:root{
+    --primary-color: #6e182a;
+    --secondary-color: #dddcdc;
+    --max-width: 1200px;
+    
+}
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    scroll-padding-top: 2rem;
+    scroll-behavior: smooth;
+}
+  
+
+
+a{
+    transition: 0.3s;
+}
+
+/* header */
+nav {
+    top: 0;
+    right: 0;
+        position: fixed;
+    isolation: isolate;
+    width: 100%;
+    background-color: antiquewhite;
+    box-shadow: 0 8px 11px rgba(14, 55, 54, 0.15);
+    z-index: 9;
+}
+
+.nav_header{
+    padding: 1rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: antiquewhite;
+}
+
+.nav_menu_btn{
+    font-size: 1rem;
+    cursor: pointer;
+    color: var(--primary-color);
+}
+
+.nav_links {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    z-index: -1;
+    transition: transform 0.5s;
+
+    
+}
+
+.nav_links.open{
+    transform: translateY(100%);
+}
+.nav_links a{
+    color: #fff;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+
+
+/* logo */
+img {
+    display: flex;
+    width: 100%;
+}
+
+.nav_logo{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav_logo_icons{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: rgb(110, 24, 42);
+    font-weight: 600;
+    font-size:1rem;
+    letter-spacing: 2px;
+    font-family: "alice", sans-serif;
+}
+
+.nav_logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    background-color: transparent;
+    flex-shrink: 0;
+}
+
+
+@media (width > 768px) {
+  
+    nav {
+      padding: 1rem 2rem 1rem 1rem;
+      position: sticky;
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav_header {
+      padding: 0;
+      background-color: transparent;
+      min-height: 56px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 32px;
+    }
+    .nav_menu_btn {
+      display: none;
+    }
+
+    .nav_links {
+      position: static;
+      width: fit-content;
+      padding: 0;
+      flex-direction: row;
+      background-color: transparent;
+      transform: none !important;
+    }
+
+    .nav_logo img {
+      gap: 0.5rem;
+      width: 56px;
+      height: 56px;  
+    }
+
+    .nav_links a {
+      font-weight: 600;
+      font-size: 21px;
+      color: rgb(73, 73, 73);
+    }
+
+    .nav_links a:hover {
+      color: var(--primary-color);
+    }
+
+    header {
+      grid-template-columns: repeat(2, 1fr);
+      align-items: center;
+    }
+}
